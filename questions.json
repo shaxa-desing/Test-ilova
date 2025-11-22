@@ -1,0 +1,12 @@
+[
+  {
+    "savol": "2 + 2 = ?",
+    "variantlar": ["3", "4", "5", "6"],
+    "javob": "4"
+  },
+  {
+    "savol": "O‘zbekiston poytaxti qayer?",
+    "variantlar": ["Samarqand", "Buxoro", "Toshkent", "Andijon"],
+    "javob": "Toshkent"
+  }
+]
